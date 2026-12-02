@@ -1,0 +1,18 @@
+{
+  "name": "reflex",
+  "version": "1.0.0",
+  "title": "مكتبة reflex للغة APL",
+  "description": "تطبيقات ويب بايثون. كلمات عربية للغة APL تلف حزمة reflex.",
+  "entry": "reflex_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "reflex"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "reflex"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-reflex"
+}
