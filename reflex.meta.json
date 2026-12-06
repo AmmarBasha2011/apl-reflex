@@ -103,6 +103,10 @@
   "EventNamespace.BACKGROUND_TASK_MARKER",
   "EventNamespace.SUPERSEDES_MARKER"
  ],
+ "names_preserved": 643,
+ "names_added": 0,
+ "names_published_name_taken": 0,
+ "published_table": "/tmp/pub/reflex.json",
  "func_items": {
   "ريفليكس_اب_اب": "reflex.app.App",
   "ريفليكس_اب_اب_أضف_باج": "reflex.app.App.add_page",
